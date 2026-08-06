@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: mophins-backend
+    runtime: docker
+    plan: free
+    region: oregon
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: MOPHINS_CORS_ORIGINS
+        value: '["http://localhost:3000"]'

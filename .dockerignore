@@ -1,0 +1,5 @@
+storage/
+__pycache__/
+*.pyc
+.pytest_cache/
+pretrained_models/
