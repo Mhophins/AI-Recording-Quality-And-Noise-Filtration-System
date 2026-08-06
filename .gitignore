@@ -1,2 +1,22 @@
-.vercel
-.env*
+# Backend
+backend/storage/
+backend/pretrained_models/
+backend/.venv/
+backend/.venv_test/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.pytest_cache/
+*.pyc
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/*.tsbuildinfo
+
+# Env
+.env
+
+# OS
+.DS_Store
+Thumbs.db
